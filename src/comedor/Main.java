@@ -5,9 +5,19 @@ import java.nio.file.Path;
 import java.time.LocalDate;
 import java.util.Scanner;
 
-/** Menu principal del sistema. */
+/**
+ * Menu principal del sistema.
+ *
+ * @author Proyecto Comedor Universitario
+ */
 public class Main {
 
+	/**
+	 * Inicia el menu en consola.
+	 *
+	 * @param args no se usan
+	 * @throws IOException si fallan los ficheros
+	 */
 	public static void main(String[] args) throws IOException {
 		Scanner teclado = new Scanner(System.in);
 		Comedor comedor = new Comedor(100);

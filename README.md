@@ -5,7 +5,6 @@ Por eso mi sistema ayuda a mantener el orden , tambien con vista a un futuro con
 
 ## Lo que aprendi
 - Antes no sabia hacer pruebas con JUnit, subir mis clases a una plataforma tanto privado como publico .
-- Lo que mas me costo fue [algo real que te paso].
 
 Autor: Miranda Paypay Jozsel Lenin - Ingenieria de Sistemas, UNH 
 
@@ -17,7 +16,7 @@ Proyecto final de Tecnicas de Programacion y Estructura de Datos (Java).
 - Entrega una sola racion por estudiante al dia, con raciones limitadas (100).
 - Permite anular la ultima atencion.
 - Lista a los estudiantes ordenados por nombre.
-- Guarda todo en ficheros de texto (carpeta `datos/`).
+- Guarda todo en la base de datos de objetos NeoDatis (`datos/comedor.odb`).
 
 ## Estructuras de datos y algoritmos
 | Que | Donde se usa | Costo |
@@ -31,8 +30,14 @@ Proyecto final de Tecnicas de Programacion y Estructura de Datos (Java).
 - `Estudiante`: datos del estudiante.
 - `Cola`, `Pila`: estructuras de datos.
 - `Comedor`: reglas del sistema.
-- `Archivo`: lectura y escritura de ficheros.
+- `Archivo`: guarda y carga los objetos con NeoDatis.
+- `Atencion`: una racion entregada.
+- `Ventana`: interfaz grafica (Swing).
 - `Main`: menu en consola.
+
+## Base de datos
+NeoDatis ODB guarda objetos Java directamente, sin tablas ni SQL.
+La libreria esta en la carpeta `lib/`.
 
 ## Como ejecutarlo
 En Eclipse: clic derecho en `Main.java` > Run As > Java Application.
